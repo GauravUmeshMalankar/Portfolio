@@ -4,7 +4,7 @@
    <div class="font-bold text-lg">Portfolio</div>
    <ul class="hidden sm:flex space-x-6 font-semibold text-sm">
     <li><a class="hover:underline" href="index.html">Home</a></li>
-    <li><a class="hover:underline" href="https://drive.google.com/file/d/1XCIbnE_AJQoNeWZRWVe2Vx8KUdgqg4zA/view?usp=drive_link">Biodata</a></li>
+    <li><a class="hover:underline" href="https://drive.google.com/file/d/1PkAKDoYOG_7cVGTqS7Jd_Et4Pq4m7RnH/view?usp=sharing">Biodata</a></li>
     <li><a class="hover:underline" href="Education.html">Education</a></li>
     <li><a class="hover:underline" href="skills.html">Skills</a></li>
     <li><a class="hover:underline" href="projects.html">Projects</a></li>
